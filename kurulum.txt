@@ -1,0 +1,50 @@
+Öncelikle bilgisayarınızda Python kurulu olması gerekmektedir (3.8'den yüksek bir sürüm tercih edilir). Daha sonra aşağıdaki adımları takip edin:
+
+Terminali Açın: Komut istemcisini (Windows'ta cmd veya PowerShell, macOS/Linux'ta Terminal) açın.
+
+Sanal Ortam Oluşturma (Önerilir): Projelerinizde bağımlılık çakışmalarını önlemek için sanal ortam kullanmak iyi bir alışkanlıktır.
+
+Bash
+
+python -m venv rasa_proje_env
+Sanal Ortamı Aktif Etme:
+
+Windows: rasa_proje_env\Scripts\activate
+
+macOS/Linux: source rasa_proje_env/bin/activate
+
+RASA Kurulumu: Sanal ortam aktifken RASA'yı yükleyin.
+
+Bash
+
+pip install rasa
+RASA Projesi Oluşturma: Boş bir RASA projesi oluşturmak için aşağıdaki komutu kullanın. Bu, size temel RASA proje yapısını sağlayacaktır.
+
+Bash
+
+rasa init --no-prompt
+Bu komut çalıştıktan sonra, actions.py, config.yml, data klasörü (içinde nlu.yml, rules.yml, stories.yml gibi dosyalar bulunur) ve domain.yml gibi dosyaların olduğu bir rasa_proje_env (veya sizin belirlediğiniz klasör adı) klasörü oluşacaktır.
+
+RASA Modelini Eğitme
+Yukarıdaki yapılandırmaları yaptıktan sonra RASA modelinizi eğitmeniz gerekir.
+
+Yapılması Gerekenler:
+
+Terminalde: Projenizin ana dizininde (yani config.yml, domain.yml gibi dosyaların olduğu dizinde) aşağıdaki komutu çalıştırın:
+
+Bash
+
+rasa train
+Bu komut, NLU modelini ve diyalog modelini eğitecektir. Eğitim tamamlandığında, models klasöründe bir model dosyası oluşacaktır.
+
+Adım 5: Sohbet Botunu Test Etme
+Modeli eğittikten sonra botunuzu test edebilirsiniz.
+
+Yapılması Gerekenler:
+
+Terminalde: Aşağıdaki komutu çalıştırın:
+
+Bash
+
+rasa shell
+Bu komut botunuzla doğrudan terminal üzerinden sohbet etmenizi sağlar. 
