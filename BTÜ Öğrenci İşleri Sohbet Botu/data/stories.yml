@@ -1,0 +1,346 @@
+version: "3.1"
+stories:
+- story: selamlaşma
+  steps:
+  - intent: greet
+  - action: utter_greet
+
+- story: hoşçakal
+  steps:
+  - intent: goodbye
+  - action: utter_goodbye
+
+- story: yardım isteme
+  steps:
+  - intent: ask_yardim
+  - action: utter_ask_yardim
+
+- story: bot challenge
+  steps:
+  - intent: bot_challenge
+  - action: utter_iamabot
+
+- story: kimlik kartı sorgulama
+  steps:
+  - intent: ask_kimlik_karti_nereden_alinir
+  - action: utter_kimlik_karti_nereden_alinir_info
+
+- story: çakışan ders sorgulama
+  steps:
+  - intent: ask_cakisan_ders
+  - action: utter_cakisan_ders_info
+
+- story: üstten ders limiti sorgulama
+  steps:
+  - intent: ask_ustten_ders_limiti
+  - action: utter_ustten_ders_limiti_info
+
+- story: yaz okulu ders şartları sorgulama
+  steps:
+  - intent: ask_yaz_okulu_ders_sartlari
+  - action: utter_yaz_okulu_ders_sartlari_info
+
+- story: sınav çakışması sorgulama
+  steps:
+  - intent: ask_sinav_cakismasi
+  - action: utter_sinav_cakismasi_info
+
+- story: bilgisayar lab sorunu sorgulama
+  steps:
+  - intent: ask_bilgisayar_lab_sorunu
+  - action: utter_bilgisayar_lab_sorunu_info
+
+- story: ders saydırma sorgulama
+  steps:
+  - intent: ask_ders_saydirma
+  - action: utter_ders_saydirma_info
+
+- story: yaz okulu staj sorgulama
+  steps:
+  - intent: ask_yaz_okulu_staj
+  - action: utter_yaz_okulu_staj_info
+
+- story: aynı firmada staj sorgulama
+  steps:
+  - intent: ask_ayni_firma_staj
+  - action: utter_ayni_firma_staj_info
+
+- story: yaz dönemi staj ders seçimi sorgulama
+  steps:
+  - intent: ask_yaz_donemi_staj_ders_secim
+  - action: utter_yaz_donemi_staj_ders_secim_info
+
+- story: isteğe bağlı staj sorgulama
+  steps:
+  - intent: ask_isteg_bagli_staj
+  - action: utter_isteg_bagli_staj_info
+
+- story: staj başlangıç sorgulama
+  steps:
+  - intent: ask_staj_baslangic
+  - action: utter_staj_baslangic_info
+
+- story: imep nedir sorgulama
+  steps:
+  - intent: ask_imep_nedir
+  - action: utter_imep_nedir_info
+
+- story: imep şartları sorgulama
+  steps:
+  - intent: ask_imep_sartlari
+  - action: utter_imep_sartlari_info
+
+- story: imep devam zorunluluğu sorgulama
+  steps:
+  - intent: ask_imep_devam_zorunlulugu
+  - action: utter_imep_devam_zorunlulugu_info
+
+- story: imep yaz okulu sorgulama
+  steps:
+  - intent: ask_imep_yaz_okulu
+  - action: utter_imep_yaz_okulu_info
+
+- story: mezuniyet şartları sorgulama
+  steps:
+  - intent: ask_mezuniyet_sartlari
+  - action: utter_mezuniyet_sartlari_info
+
+- story: erasmus yararlanma sorgulama
+  steps:
+  - intent: ask_erasmus_yararlanma
+  - action: utter_erasmus_yararlanma_info
+
+- story: ek tek sınav geçme notu sorgulama
+  steps:
+  - intent: ask_ek_tek_sinav_gecme_notu
+  - action: utter_ek_tek_sinav_gecme_notu_info
+
+- story: tek sınav nedir sorgulama
+  steps:
+  - intent: ask_tek_sinav_nedir
+  - action: utter_tek_sinav_nedir_info
+
+- story: azami süre ek sınav sorgulama
+  steps:
+  - intent: ask_azami_sure_ek_sinav
+  - action: utter_azami_sure_ek_sinav_info
+
+- story: akademik danışman kimdir sorgulama
+  steps:
+  - intent: ask_akademik_danisman_kimdir
+  - action: utter_akademik_danisman_kimdir_info
+
+- story: btü konuşmaları dersi sorgulama
+  steps:
+  - intent: ask_btu_konusmalari_dersi
+  - action: utter_btu_konusmalari_dersi_info
+
+- story: bütünleme sınavı nedir sorgulama
+  steps:
+  - intent: ask_butunleme_sinavi_nedir
+  - action: utter_butunleme_sinavi_nedir_info
+
+- story: çift anadal programı nedir sorgulama
+  steps:
+  - intent: ask_cift_anadal_programi_nedir
+  - action: utter_cift_anadal_programi_nedir_info
+
+- story: ders ekle sil dönemi sorgulama
+  steps:
+  - intent: ask_ders_ekle_sil_donemi
+  - action: utter_ders_ekle_sil_donemi_info
+
+- story: ders intibak başvurusu sorgulama
+  steps:
+  - intent: ask_ders_intibak_basvurusu
+  - action: utter_ders_intibak_basvurusu_info
+
+- story: ders kayıt çakışması sorgulama
+  steps:
+  - intent: ask_ders_kayit_cakismasi
+  - action: utter_ders_kayit_cakismasi_info
+
+- story: ders kontenjan dolması sorgulama
+  steps:
+  - intent: ask_ders_kontenjan_dolmasi
+  - action: utter_ders_kontenjan_dolmasi_info
+
+- story: ders seçimi kayıt yenileme sorgulama
+  steps:
+  - intent: ask_ders_secimi_kayit_yenileme
+  - action: utter_ders_secimi_kayit_yenileme_info
+
+- story: ders devam mecburiyeti sorgulama
+  steps:
+  - intent: ask_ders_devam_mecburiyeti
+  - action: utter_ders_devam_mecburiyeti_info
+
+- story: e-kampus giriş sorgulama
+  steps:
+  - intent: ask_e_kampus_giris
+  - action: utter_e_kampus_giris_info
+
+- story: e-posta şifre öğrenme sorgulama
+  steps:
+  - intent: ask_e_posta_sifre_ogrenme
+  - action: utter_e_posta_sifre_ogrenme_info
+
+- story: e-posta şifre unuttum sorgulama
+  steps:
+  - intent: ask_e_posta_sifre_unuttum
+  - action: utter_e_posta_sifre_unuttum_info
+
+- story: tekrar alınması gereken dersler sorgulama
+  steps:
+  - intent: ask_tekrar_alinmasi_gereken_dersler
+  - action: utter_tekrar_alinmasi_gereken_dersler_info
+
+- story: indirimli seyahat kartı sorgulama
+  steps:
+  - intent: ask_indirimli_seyahat_karti
+  - action: utter_indirimli_seyahat_karti_info
+
+- story: kayıt dondurma sorgulama
+  steps:
+  - intent: ask_kayit_dondurma
+  - action: utter_kayit_dondurma_info
+
+- story: katkı payı öğrenim ücreti sorgulama
+  steps:
+  - intent: ask_katki_payi_ogrenim_ucreti
+  - action: utter_katki_payi_ogrenim_ucreti_info
+
+- story: kayıt sildirme sorgulama
+  steps:
+  - intent: ask_kayit_sildirme
+  - action: utter_kayit_sildirme_info
+
+- story: mazeret sınavı nedir sorgulama
+  steps:
+  - intent: ask_mazeret_sinavi_nedir
+  - action: utter_mazeret_sinavi_nedir_info
+
+- story: mazeret ders seçimi sorgulama
+  steps:
+  - intent: ask_mazeret_ders_secimi
+  - action: utter_mazeret_ders_secimi_info
+
+- story: öğrenci belgesi pasif sorgulama
+  steps:
+  - intent: ask_ogrenci_belgesi_pasif
+  - action: utter_ogrenci_belgesi_pasif_info
+
+- story: öğrenci belgesi nasıl alınır sorgulama
+  steps:
+  - intent: ask_ogrenci_belgesi_nasil_alinir
+  - action: utter_ogrenci_belgesi_nasil_alinir_info
+
+- story: obs şifre unuttum sorgulama
+  steps:
+  - intent: ask_obs_sifre_unuttum
+  - action: utter_obs_sifre_unuttum_info
+
+- story: obs giriş sorgulama
+  steps:
+  - intent: ask_obs_giris
+  - action: utter_obs_giris_info
+
+- story: öğrenci kartı nasıl alınır sorgulama
+  steps:
+  - intent: ask_ogrenci_karti_nasil_alinir
+  - action: utter_ogrenci_karti_nasil_alinir_info
+
+- story: öğrenci kartı yenileme sorgulama
+  steps:
+  - intent: ask_ogrenci_karti_yenileme
+  - action: utter_ogrenci_karti_yenileme_info
+
+- story: öğrenci numarası öğrenme sorgulama
+  steps:
+  - intent: ask_ogrenci_numarasi_ogrenme
+  - action: utter_ogrenci_numarasi_ogrenme_info
+
+- story: öğretim planı nedir sorgulama
+  steps:
+  - intent: ask_ogretim_plani_nedir
+  - action: utter_ogretim_plani_nedir_info
+
+- story: önceki öğrenmelerin tanınması başvuru sorgulama
+  steps:
+  - intent: ask_onceki_ogrenmelerin_taninmasi_basvuru
+  - action: utter_onceki_ogrenmelerin_taninmasi_basvuru_info
+
+- story: önceki öğrenmelerin tanınması nedir sorgulama
+  steps:
+  - intent: ask_onceki_ogrenmelerin_taninmasi_nedir
+  - action: utter_onceki_ogrenmelerin_taninmasi_nedir_info
+
+- story: ösym ilk kayıt sorgulama
+  steps:
+  - intent: ask_osym_ilk_kayit
+  - action: utter_osym_ilk_kayit_info
+
+- story: program öğrenim süreleri sorgulama
+  steps:
+  - intent: ask_program_ogrenim_sureleri
+  - action: utter_program_ogrenim_sureleri_info
+
+- story: seçmeli ders nedir sorgulama
+  steps:
+  - intent: ask_secmeli_ders_nedir
+  - action: utter_secmeli_ders_nedir_info
+
+- story: sınav sonucu itiraz sorgulama
+  steps:
+  - intent: ask_sinav_sonucu_itiraz
+  - action: utter_sinav_sonucu_itiraz_info
+
+- story: sınav türleri sorgulama
+  steps:
+  - intent: ask_sinav_turleri
+  - action: utter_sinav_turleri_info
+
+- story: sınavlar nasıl değerlendirilir sorgulama
+  steps:
+  - intent: ask_sinavlar_nasil_degerlendirilir
+  - action: utter_sinavlar_nasil_degerlendirilir_info
+
+- story: sosyal transkript başvuru sorgulama
+  steps:
+  - intent: ask_sosyal_transkript_basvuru
+  - action: utter_sosyal_transkript_basvuru_info
+
+- story: sosyal transkript nedir sorgulama
+  steps:
+  - intent: ask_sosyal_transkript_nedir
+  - action: utter_sosyal_transkript_nedir_info
+
+- story: tek ders sınavı nedir sorgulama
+  steps:
+  - intent: ask_tek_ders_sinavi_nedir
+  - action: utter_tek_ders_sinavi_nedir_info
+
+- story: transkript belgesi nasıl alınır sorgulama
+  steps:
+  - intent: ask_transkript_belgesi_nasil_alinir
+  - action: utter_transkript_belgesi_nasil_alinir_info
+
+- story: ilk kayıt sonrası işlem sorgulama
+  steps:
+  - intent: ask_ilk_kayit_sonrasi_islem
+  - action: utter_ilk_kayit_sonrasi_islem_info
+
+- story: yan dal programı nedir sorgulama
+  steps:
+  - intent: ask_yan_dal_programi_nedir
+  - action: utter_yan_dal_programi_nedir_info
+
+- story: yatay geçiş koşulları sorgulama
+  steps:
+  - intent: ask_yatay_gecis_kosullari
+  - action: utter_yatay_gecis_kosullari_info
+
+- story: yurt içi dışı değişim sorgulama
+  steps:
+  - intent: ask_yurt_ici_disi_degisim
+  - action: utter_yurt_ici_disi_degisim_info

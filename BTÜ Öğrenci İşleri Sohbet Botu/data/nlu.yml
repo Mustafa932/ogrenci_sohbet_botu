@@ -1,0 +1,487 @@
+version: "3.1"
+nlu:
+- intent: greet
+  examples: |
+    - merhaba
+    - selam
+    - nasılsın
+    - günaydın
+    - iyi akşamlar
+    - selamun aleyküm
+
+- intent: goodbye
+  examples: |
+    - güle güle
+    - hoşça kal
+    - görüşürüz
+    - bay bay
+    - iyi günler
+    - kendine iyi bak
+
+- intent: ask_yardim
+  examples: |
+    - bana yardım eder misin
+    - ne yapabilirim
+    - nasıl yardımcı olabilirsin
+    - bir sorum var
+    - yardımcı ol
+    - ne konuda yardımcı oluyorsun
+
+- intent: bot_challenge
+  examples: |
+    - sen bir bot musun
+    - sen kimsin
+    - sen gerçek misin
+    - bir robot musun
+    - sen bot musun
+
+- intent: ask_kimlik_karti_nereden_alinir
+  examples: |
+    - Kimlik kartımı nereden alabilirim?
+    - Öğrenci kimlik kartımı nereden teslim alabilirim?
+    - Kimliğimi almak için nereye gitmeliyim?
+    - Kimliğimi nereden teslim ediyorsunuz?
+    - Nereden kimlik kartı alabilirim?
+    - Öğrenci kimliğimi nereden alırım?
+
+- intent: ask_cakisan_ders
+  examples: |
+    - Çakışan dersimi alabilir miyim?
+    - Çakışan dersleri seçebilir miyim?
+    - İki dersin saati çakışıyorsa ne yapmalıyım?
+    - Çakışan dersleri seçmek mümkün mü?
+    - Derslerim çakışıyor, alabilir miyim?
+
+- intent: ask_ustten_ders_limiti
+  examples: |
+    - Yönetmeliğin izin verdiğinden daha fazla üstten ders alabilir miyim?
+    - Üstten ders alma limiti nedir?
+    - Fazladan ders seçebilir miyim?
+    - Üstten daha fazla ders almam mümkün mü?
+    - Yönetmelik üstten ders konusunda ne diyor?
+
+- intent: ask_yaz_okulu_ders_sartlari
+  examples: |
+    - Yaz okulunda kaç ders alabilirim?
+    - Yaz okulu ders şartları nedir?
+    - İntibak için neler gerekli?
+    - Yaz okulunda ders alma koşulları nelerdir?
+    - Yaz okulunda maksimum kaç ders seçebilirim?
+    - Yaz okulu ders sayısı intibak için gerekli mi?
+
+- intent: ask_sinav_cakismasi
+  examples: |
+    - Sınavlarım çakışıyor ne yapmalıyım?
+    - Sınav takvimimde çakışma var, nasıl düzeltirim?
+    - Sınav çakışmalarında ne yapmalıyım?
+    - Çakışan sınavlar için çözüm var mı?
+    - Sınav saatlerim uyuşmuyor, nereye başvurmalıyım?
+
+- intent: ask_bilgisayar_lab_sorunu
+  examples: |
+    - Bilgisayar laboratuvarında sorun var ne yapabilirim?
+    - Labdaki bilgisayar bozuk, kime danışmalıyım?
+    - Bilgisayar laboratuvarında login olamıyorum.
+    - Bilgisayar labında problem yaşıyorum.
+    - Lab bilgisayarım çalışmıyor.
+
+- intent: ask_ders_saydirma
+  examples: |
+    - Farklı üniversiteden almış olduğum dersleri saydırabilir miyim?
+    - Ders saydırmak için ne yapmalıyım?
+    - Daha önce aldığım dersleri muaf saydırabilir miyim?
+    - Ders eşdeğerlik başvurusu nasıl yapılır?
+    - Başka üniversitedeki derslerimi saydırabilir miyim?
+
+- intent: ask_yaz_okulu_staj
+  examples: |
+    - Yaz okulunda ders alırken staj yapılabilir mi?
+    - Yaz okulunda staj yapabiliyor muyum?
+    - Ders alırken staj yapma imkanı var mı?
+    - Yaz okulu ile staj aynı anda olur mu?
+
+- intent: ask_ayni_firma_staj
+  examples: |
+    - Aynı firmada iki staj yapılabilir mi?
+    - Aynı şirkette birden fazla staj yapabilir miyim?
+    - Aynı firmada ikinci stajı yapma şartları nelerdir?
+    - Bir firmada iki kez staj olur mu?
+
+- intent: ask_yaz_donemi_staj_ders_secim
+  examples: |
+    - Yaz döneminde staj yapmadım. Takip eden güz döneminde staj dersini seçmem gerekiyor mu?
+    - Yaz stajı yapmadıysam güz döneminde dersini seçmeli miyim?
+    - Staj yapmayınca dersini otomasyonda seçmek zorunlu mu?
+    - Staj dersini güz döneminde seçmek gerekir mi?
+
+- intent: ask_isteg_bagli_staj
+  examples: |
+    - İsteğe bağlı staj yapabilir miyim?
+    - Dönem içerisinde staj yapabilir miyim?
+    - Gönüllü staj imkanı var mı?
+    - Okul döneminde staj nasıl yapılır?
+    - İsteğe bağlı staj şartları nelerdir?
+
+- intent: ask_staj_baslangic
+  examples: |
+    - Stajı en erken ne zaman yapabilirim?
+    - Staja kaçıncı sınıfta başlayabilirim?
+    - Staj için erken başvuru var mı?
+    - En erken ne zaman staj yapmaya başlayabilirim?
+    - Staj dönemi ne zaman başlar?
+
+- intent: ask_imep_nedir
+  examples: |
+    - İMEP nedir?
+    - İMEP ne anlama geliyor?
+    - İşletmede Mesleki Eğitim Programı hakkında bilgi verir misin?
+    - İMEP hakkında bilgi almak istiyorum.
+
+- intent: ask_imep_sartlari
+  examples: |
+    - İMEP yapabilme şartları nelerdir?
+    - İMEP için gerekli koşullar nedir?
+    - İşletmede mesleki eğitime katılma şartları?
+    - İMEP programına nasıl başvurabilirim?
+
+- intent: ask_imep_devam_zorunlulugu
+  examples: |
+    - 4.Sınıf öğrencisiyim ama önceki dönemlerden almadığım, devam zorunluluğu olan derslerim var. Önce İMEP yapıp gelecek sene dersleri alabilir miyim?
+    - İMEP yapmadan önce alttan dersleri bitirmem mi gerekiyor?
+    - Devam zorunluluğu olan derslerim varken İMEP yapabilir miyim?
+    - Önceki dönemden kalan devam zorunluluğu olan dersler İMEP'i etkiler mi?
+
+- intent: ask_imep_yaz_okulu
+  examples: |
+    - İMEP için devam zorunluluğu olan dersim için yaz okulu yapabilir miyim?
+    - Devam zorunluluğunu yaz okulunda tamamlayıp İMEP yapabilir miyim?
+    - İMEP'ten önce yaz okulunda ders alsam olur mu?
+    - Yaz okulu ile İMEP devam şartı kaldırılabilir mi?
+
+- intent: ask_mezuniyet_sartlari
+  examples: |
+    - Mezun olabilmem için gerekli şartlar nelerdir?
+    - Mezuniyet koşulları nelerdir?
+    - Diplomayı almak için ne yapmalıyım?
+    - Mezun olmak için hangi şartları sağlamalıyım?
+    - Mezuniyet için gerekenler neler?
+
+- intent: ask_erasmus_yararlanma
+  examples: |
+    - Erasmus+ öğrenim hareketliliğinden kimler yararlanabilir?
+    - Erasmus'a kimler başvurabilir?
+    - Erasmus öğrenim hareketliliğine katılma şartları neler?
+    - Kimler Erasmus'tan faydalanabilir?
+
+- intent: ask_ek_tek_sinav_gecme_notu
+  examples: |
+    - Ek sınav ve Tek sınavlarda geçme notu nedir?
+    - Tek ders sınavı geçme notu nedir?
+    - Ek sınav geçme notu kaç?
+    - Ek sınav ve tek ders sınavı yönetmeliği?
+
+- intent: ask_tek_sinav_nedir
+  examples: |
+    - Tek sınav nedir?
+    - Tek ders sınavı hakkında bilgi verir misin?
+    - Tek ders sınavının tanımı?
+
+- intent: ask_azami_sure_ek_sinav
+  examples: |
+    - Azami Öğrenim Süresi/Ek Sınav nedir?
+    - Azami öğrenim süresi hakkında bilgi alabilir miyim?
+    - Ek sınavlar ve azami süre yönetmeliği nerede?
+    - Maksimum öğrenim süresi nedir?
+
+- intent: ask_akademik_danisman_kimdir
+  examples: |
+    - Akademik danışman kimdir, ne zaman ilan edilir?
+    - Danışmanım kim olacak?
+    - Akademik danışmanlar ne zaman belirlenir?
+    - Danışmanlık ne işe yarar?
+    - Akademik danışmanımın bilgilerine nasıl ulaşırım?
+
+- intent: ask_btu_konusmalari_dersi
+  examples: |
+    - BTÜ Konuşmaları dersi tam olarak nasıl bir ders, diğer derslerden farkı nedir?
+    - BTÜ Konuşmaları dersi hakkında bilgi?
+    - Sosyal Transkript verilen ders hangisi?
+    - BTÜ Konuşmaları dersinin içeriği?
+
+- intent: ask_butunleme_sinavi_nedir
+  examples: |
+    - Bütünleme sınavı nedir?
+    - Bütünleme sınavına kimler girebilir?
+    - Bütünleme sınavı koşulları nelerdir?
+    - Bütünleme sınav notu ne yerine geçer?
+
+- intent: ask_cift_anadal_programi_nedir
+  examples: |
+    - Çift anadal programı nedir?
+    - Çift anadal ne anlama geliyor?
+    - İki ayrı diploma alma programı?
+
+- intent: ask_ders_ekle_sil_donemi
+  examples: |
+    - Ders ekle/sil dönemi nedir?
+    - Ders ekleme çıkarma ne zaman yapılır?
+    - Ders ekle sil dönemi hakkında bilgi?
+    - Ders kayıt haftasından sonraki hafta ne yapılır?
+
+- intent: ask_ders_intibak_basvurusu
+  examples: |
+    - Ders intibak başvuru işlemleri ne zaman ve nereye yapılır?
+    - Ders denklik başvurusu ne zaman yapılır?
+    - Ders intibakı için nereye başvurulur?
+    - Muafiyet dilekçesi ne zamana kadar verilebilir?
+
+- intent: ask_ders_kayit_cakismasi
+  examples: |
+    - Ders kaydında, ders çakışması durumunda ne yapabilirim?
+    - Çakışan derse kaydolamaz mıyım?
+    - Çakışan dersi başka bir programdan alabilir miyim?
+    - Ders çakışması olursa nereye dilekçe vermeliyim?
+
+- intent: ask_ders_kontenjan_dolmasi
+  examples: |
+    - Ders kontenjanı dolduğundan ne yapmalıyım?
+    - Dersin kontenjanı doldu, ne yapabilirim?
+    - Ders kontenjanları hakkında bilgi?
+    - Kontenjanı dolan ders için nereye başvurmalıyım?
+
+- intent: ask_ders_secimi_kayit_yenileme
+  examples: |
+    - Ders seçimi/kayıt yenileme işlemlerini nasıl yapmalıyım?
+    - Ders kayıt yenileme nasıl yapılır?
+    - Akademik takvime göre kayıt yenileme?
+    - Ders seçimi süresi ve kuralları nelerdir?
+
+- intent: ask_ders_devam_mecburiyeti
+  examples: |
+    - Derslerin devam mecburiyetleri var mı?
+    - Derste devam zorunluluğu ne kadar?
+    - Uygulama dersleri devam zorunluluğu?
+    - Teorik derslere katılım şartı?
+
+- intent: ask_e_kampus_giris
+  examples: |
+    - E-Kampüs sistemine nasıl giriş yapabilirim?
+    - E-Kampüse nasıl girilir?
+    - Ekampus şifrem ne?
+    - E-Kampüs kullanıcı adı ve şifresi?
+
+- intent: ask_e_posta_sifre_ogrenme
+  examples: |
+    - E-posta adresimi ve şifremi nasıl öğrenebilirim?
+    - Üniversite e-posta şifremi nereden öğrenirim?
+    - E-posta bilgilerim SMS ile mi geliyor?
+
+- intent: ask_e_posta_sifre_unuttum
+  examples: |
+    - E-posta şifresini unuttum ve internete giremiyorum ne yapmalıyım?
+    - E-posta şifremi nasıl sıfırlarım?
+    - Unutulan e-posta şifresi için nereye başvurulur?
+
+- intent: ask_tekrar_alinmasi_gereken_dersler
+  examples: |
+    - Hangi dersleri tekrar almak zorundayım?
+    - FF, FD, K, D notu aldığım dersler?
+    - Başarısız dersleri tekrar alma zorunluluğu?
+
+- intent: ask_indirimli_seyahat_karti
+  examples: |
+    - İndirimli seyahat kartımı nasıl çıkartabilirim?
+    - Seyahat kartı başvurusu nasıl yapılır?
+    - Öğrenci indirimli kartı için belgeler?
+    - Burulas kartı nasıl alınır?
+
+- intent: ask_kayit_dondurma
+  examples: |
+    - İzinli sayılma (kayıt dondurma) işlemleri nasıl yapılır?
+    - Kayıt dondurma şartları nelerdir?
+    - Kayıt dondurmak için nereye başvurulur?
+    - İzinli sayılma süresi ne kadar?
+
+- intent: ask_katki_payi_ogrenim_ucreti
+  examples: |
+    - Katkı payı/öğrenim ücretini ne zaman ödemem gerekir?
+    - Öğrenim ücreti ne zaman ödenir?
+    - Katkı payı ödeme tarihleri?
+    - Çift anadalda katkı payı nasıl ödenir?
+
+- intent: ask_kayit_sildirme
+  examples: |
+    - Kayıt sildirmek istiyorum, bunun için ne yapmam gerekmektedir?
+    - Üniversiteden kaydımı nasıl sildiririm?
+    - Kayıt silme işlemleri nelerdir?
+    - Öğrencilik hakkımı bitirmek için ne yapmalıyım?
+
+- intent: ask_mazeret_sinavi_nedir
+  examples: |
+    - Mazeret sınavı nedir?
+    - Mazeret sınavına kimler girebilir?
+    - Mazeret sınavı için nereye başvurulur?
+    - Mazeret sınav hakkı nasıl alınır?
+
+- intent: ask_mazeret_ders_secimi
+  examples: |
+    - Mazeretim sebebiyle ders seçimi/kayıt yenileme işlemlerini yapamadım. Ne yapmalıyım?
+    - Mazeretli ders seçimi nasıl yapılır?
+    - Kayıt yenileme süresi geçti, mazeretim vardı.
+    - Mazeretimle kayıt yenileyebilir miyim?
+
+- intent: ask_ogrenci_belgesi_pasif
+  examples: |
+    - Öğrenci Belgemde durumum Pasif olarak görünmekte ne yapabilirim?
+    - Öğrenci belgem pasif görünüyor, neden?
+    - Öğrenci belgesinde pasif yazıyorsa ne anlama gelir?
+
+- intent: ask_ogrenci_belgesi_nasil_alinir
+  examples: |
+    - Öğrenci belgesine ihtiyacım var. Öğrenci belgesini nasıl alabilirim?
+    - E-imzalı öğrenci belgesi nasıl alınır?
+    - Öğrenci belgesi talebi nasıl yapılır?
+    - Obs üzerinden öğrenci belgesi nasıl alınır?
+
+- intent: ask_obs_sifre_unuttum
+  examples: |
+    - Öğrenci İşleri Bilgi Sistemi şifremi unuttum veya sisteme girişte problem yaşıyorum. Ne yapmalıyım?
+    - OBS şifremi unuttum nasıl sıfırlarım?
+    - Öğrenci bilgi sistemi şifremi unuttum.
+    - OBS'ye giremiyorum şifremi nasıl yenilerim?
+
+- intent: ask_obs_giris
+  examples: |
+    - Öğrenci İşleri Bilgi Sistemine nasıl giriş yapabilirim?
+    - OBS'ye nasıl girilir?
+    - Öğrenci bilgi sistemi giriş ekranı neresi?
+    - OBS ilk giriş nasıl yapılır?
+
+- intent: ask_ogrenci_karti_nasil_alinir
+  examples: |
+    - Öğrenci kartımı nasıl alabilirim?
+    - Kimlik kartımı nasıl teslim alabilirim?
+    - Yeni öğrenci kimlik kartı nereden alınır?
+
+- intent: ask_ogrenci_karti_yenileme
+  examples: |
+    - Öğrenci kartımı yeniletmek için ne yapmalıyım?
+    - Kayıp öğrenci kimlik kartı başvurusu nasıl yapılır?
+    - Bozuk öğrenci kartını nasıl yenilerim?
+    - Öğrenci kartını kaybettim, yenisi için ne yapmalıyım?
+
+- intent: ask_ogrenci_numarasi_ogrenme
+  examples: |
+    - Öğrenci Numaramı nasıl öğrenebilirim?
+    - Öğrenci numaramı unuttum, nasıl bulurum?
+    - Yeni kayıt olan öğrenci numarasını nasıl öğrenir?
+
+- intent: ask_ogretim_plani_nedir
+  examples: |
+    - Öğretim planı (müfredat) nedir?
+    - Müfredat hakkında bilgi?
+    - Öğretim planı içeriği nedir?
+    - Mezun olmak için müfredat derslerini tamamlamak gerekli mi?
+
+- intent: ask_onceki_ogrenmelerin_taninmasi_basvuru
+  examples: |
+    - Önceki öğrenmelerin tanınması için yapılacak tüm başvuru ve işlemler ne zaman yapılmaktadır?
+    - Daha önce alınan derslerin tanınması başvuruları ne zaman?
+    - Akademik birimlere ne zaman başvuru yapılır?
+
+- intent: ask_onceki_ogrenmelerin_taninmasi_nedir
+  examples: |
+    - Önceki Öğrenmelerin Tanınması nedir?
+    - Daha önceki öğrenmelerin kredilendirilmesi ne demek?
+    - Yükseköğretim kurumu dışında edinilen kazanımların tanınması?
+
+- intent: ask_osym_ilk_kayit
+  examples: |
+    - ÖSYM ile Üniversitenizde ilk kayıt işlemleri nasıl yapılıyor?
+    - Üniversiteye ilk kayıt nasıl yapılır?
+    - E-Devletten kayıt olunur mu?
+    - İlk kayıt için hangi belgeler gerekli?
+
+- intent: ask_program_ogrenim_sureleri
+  examples: |
+    - Programların eğitim-öğretim süreleri ne kadardır?
+    - Lisans programı azami süresi ne kadar?
+    - Hazırlık sınıfı öğrenim süresi nedir?
+    - Eğitim-öğretim süreleri ne kadar olmalı?
+
+- intent: ask_secmeli_ders_nedir
+  examples: |
+    - Seçmeli ders ne demektir?
+    - Seçmeli dersler hakkında bilgi?
+    - Seçmeli dersler nasıl seçilir?
+    - Başarısız olunan seçmeli ders yerine başka alınabilir mi?
+
+- intent: ask_sinav_sonucu_itiraz
+  examples: |
+    - Sınav sonuçlarına itiraz edebilir miyim?
+    - Sınav notuna itiraz nasıl yapılır?
+    - Sınav sonucuna itiraz süresi ne kadar?
+    - Sınav itirazları nereye yapılır?
+
+- intent: ask_sinav_turleri
+  examples: |
+    - Sınav türleri nelerdir?
+    - Üniversitedeki sınav çeşitleri nelerdir?
+    - Hangi sınavlar yapılmaktadır?
+
+- intent: ask_sinavlar_nasil_degerlendirilir
+  examples: |
+    - Sınavlar nasıl değerlendirilmektedir?
+    - Sınav değerlendirme yönergesi nedir?
+    - Sınavlar neye göre puanlanır?
+
+- intent: ask_sosyal_transkript_basvuru
+  examples: |
+    - Sosyal Transkript için nasıl başvuru yapabilirim?
+    - Sosyal transkript başvurusu nasıl yapılır?
+    - Sosyal faaliyetlerin transkriptte görünmesi için ne yapmalıyım?
+
+- intent: ask_sosyal_transkript_nedir
+  examples: |
+    - Sosyal Transkript Nedir?
+    - Sosyal transkript ne işe yarar?
+    - Öğrenim süresince yapılan faaliyetlerin kaydı?
+
+- intent: ask_tek_ders_sinavi_nedir
+  examples: |
+    - Tek ders sınavı nedir?
+    - Mezun olmak üzere tek dersi kalanlar için sınav?
+    - Tek ders sınavı koşulları nelerdir?
+
+- intent: ask_transkript_belgesi_nasil_alinir
+  examples: |
+    - Transkript belgesine ihtiyacım var. Transkript belgesini nasıl alabilirim?
+    - E-imzalı transkript nasıl alınır?
+    - Transkript belgesi talebi?
+    - Obs üzerinden transkript nasıl alınır?
+
+- intent: ask_ilk_kayit_sonrasi_islem
+  examples: |
+    - Üniversiteye ilk kez kayıt yaptırdıktan sonra başka kayıt işlemleri de var mı?
+    - İlk kayıttan sonra ne yapmalıyım?
+    - Elektronik ortamda ders seçimi nasıl yapılır?
+
+- intent: ask_yan_dal_programi_nedir
+  examples: |
+    - Yan dal programı nedir?
+    - Yan dal programı sertifika verir mi?
+    - Başka bir diploma programında ders alma?
+
+- intent: ask_yatay_gecis_kosullari
+  examples: |
+    - Yatay Geçiş başvuru koşulları nelerdir?
+    - Yatay geçiş şartları nelerdir?
+    - Kurum içi yatay geçiş nasıl yapılır?
+    - Üniversiteler arası yatay geçiş yönetmeliği?
+
+- intent: ask_yurt_ici_disi_degisim
+  examples: |
+    - Yurt İçi, Yurt Dışı Üniversiteler ile İş birliği ve Değişim Programları?
+    - Farabi, Erasmus, Mevlana programları nelerdir?
+    - Öğrenci değişim programları hakkında bilgi?
+    - Yurt dışı değişim programları neler?

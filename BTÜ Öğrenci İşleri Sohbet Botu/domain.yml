@@ -1,0 +1,284 @@
+version: "3.1"
+intents:
+  - greet
+  - goodbye
+  - ask_yardim
+  - bot_challenge 
+
+  # Yeni Eklenen Niyetler
+  - ask_kimlik_karti_nereden_alinir
+  - ask_cakisan_ders
+  - ask_ustten_ders_limiti
+  - ask_yaz_okulu_ders_sartlari
+  - ask_sinav_cakismasi
+  - ask_bilgisayar_lab_sorunu
+  - ask_ders_saydirma
+  - ask_yaz_okulu_staj
+  - ask_ayni_firma_staj
+  - ask_yaz_donemi_staj_ders_secim
+  - ask_isteg_bagli_staj
+  - ask_staj_baslangic
+  - ask_imep_nedir
+  - ask_imep_sartlari
+  - ask_imep_devam_zorunlulugu
+  - ask_imep_yaz_okulu
+  - ask_mezuniyet_sartlari
+  - ask_erasmus_yararlanma
+  - ask_ek_tek_sinav_gecme_notu
+  - ask_tek_sinav_nedir
+  - ask_azami_sure_ek_sinav
+  - ask_akademik_danisman_kimdir
+  - ask_btu_konusmalari_dersi
+  - ask_butunleme_sinavi_nedir
+  - ask_cift_anadal_programi_nedir
+  - ask_ders_ekle_sil_donemi
+  - ask_ders_intibak_basvurusu
+  - ask_ders_kayit_cakismasi
+  - ask_ders_kontenjan_dolmasi
+  - ask_ders_secimi_kayit_yenileme
+  - ask_ders_devam_mecburiyeti
+  - ask_e_kampus_giris
+  - ask_e_posta_sifre_ogrenme
+  - ask_e_posta_sifre_unuttum
+  - ask_tekrar_alinmasi_gereken_dersler
+  - ask_indirimli_seyahat_karti
+  - ask_kayit_dondurma
+  - ask_katki_payi_ogrenim_ucreti
+  - ask_kayit_sildirme
+  - ask_mazeret_sinavi_nedir
+  - ask_mazeret_ders_secimi
+  - ask_ogrenci_belgesi_pasif
+  - ask_ogrenci_belgesi_nasil_alinir
+  - ask_obs_sifre_unuttum
+  - ask_obs_giris
+  - ask_ogrenci_karti_nasil_alinir
+  - ask_ogrenci_karti_yenileme
+  - ask_ogrenci_numarasi_ogrenme
+  - ask_ogretim_plani_nedir
+  - ask_onceki_ogrenmelerin_taninmasi_basvuru
+  - ask_onceki_ogrenmelerin_taninmasi_nedir
+  - ask_osym_ilk_kayit
+  - ask_program_ogrenim_sureleri
+  - ask_secmeli_ders_nedir
+  - ask_sinav_sonucu_itiraz
+  - ask_sinav_turleri
+  - ask_sinavlar_nasil_degerlendirilir
+  - ask_sosyal_transkript_basvuru
+  - ask_sosyal_transkript_nedir
+  - ask_tek_ders_sinavi_nedir
+  - ask_transkript_belgesi_nasil_alinir
+  - ask_ilk_kayit_sonrasi_islem
+  - ask_yan_dal_programi_nedir
+  - ask_yatay_gecis_kosullari
+  - ask_yurt_ici_disi_degisim
+
+responses:
+  utter_greet:
+    - text: Merhaba! Size nasıl yardımcı olabilirim?
+    - text: Selam! Ne konuda bilgi almak istersiniz?
+
+  utter_goodbye:
+    - text: Güle güle! Başka bir sorunuz olursa çekinmeyin.
+    - text: Hoşça kalın!
+
+  utter_iamabot: 
+    - text: Ben bir botum.
+    - text: Ben bir yapay zeka asistanıyım.
+
+  utter_ask_yardim:
+    - text: Öğrenci işleri, akademik konular veya üniversite süreçleri hakkında size yardımcı olabilirim. Ne öğrenmek istersiniz?
+
+  utter_kimlik_karti_nereden_alinir_info:
+    - text: Kimlik kartınızı G-Z01'deki bölüm sekreterinden alabilirsiniz.
+
+  utter_cakisan_ders_info:
+    - text: Eğer derslerin birinde devam zorunluluğunuz yoksa çakışan dersi alabilirsiniz.
+
+  utter_ustten_ders_limiti_info:
+    - text: Fazladan ders alındığında mezun olunabilecek durumlarda Fakülte Yönetim Kurulunda değerlendirmek üzere başvuru yapılabilir.
+
+  utter_yaz_okulu_ders_sartlari_info:
+    - text: "Yaz okulundan en fazla 4 ders alınabilir. Bir dönemde en fazla 2 ders alınabilir. Üniversiteye yerleşme yılınızdaki gideceğiniz üniversitenin puanı bizim bölümün puanından düşük olmamalıdır."
+
+  utter_sinav_cakismasi_info:
+    - text: "Sınav programı önce taslak program olarak bölüm ve dekanlık web sayfasında yayınlanmaktadır. Duyuruda belirtilen zaman diliminde belirtilen mail adresine çakışma dilekçesini mail olarak gönderebilirsiniz."
+
+  utter_bilgisayar_lab_sorunu_info:
+    - text: "Login olma ya da bilgisayar bozuk Bilgisayar laboratuvarı komisyonundaki görevli araştırma görevlileri ile iletişime geçiniz."
+
+  utter_ders_saydirma_info:
+    - text: "Eşdeğer sayılması istenen bir dersin ders saatine bakılmaksızın AKTS kredisinin, eşdeğer sayılacak dersin AKTS kredisinin en az % 65’ine eşit olması gereklidir. Dersin saydırılması için intibak formu doldurulmalı ve bölüm sekreterliğine teslim edilmelidir."
+
+  utter_yaz_okulu_staj_info:
+    - text: Yaz okulu süresince staj yapılamaz.
+
+  utter_ayni_firma_staj_info:
+    - text: Evet. Büyük işletmelerin farklı bölümlerinde olmak şartıyla yapılabilir.
+
+  utter_yaz_donemi_staj_ders_secim_info:
+    - text: Seçmek gerekmiyor. Otomasyon gereği seçmek zorunda kalınsa ya da yanlışlıkla seçilse herhangi bir sorun teşkil etmez.
+
+  utter_isteg_bagli_staj_info:
+    - text: "Yapılabilir. Bölüm sayfası / Akademik / Staj Esasları başlığı altında detayları belirtilmiştir."
+
+  utter_staj_baslangic_info:
+    - text: "Staja en erken 2. sınıf sonunda başvuru yapılabilir. Yaz dönemi ve ara dönemlerde staj yapılabilir. Dönem içerisinde, sadece mezun durumunda olan ve şartları sağlayan öğrenciler staj yapabilir."
+
+  utter_imep_nedir_info:
+    - text: "İşletmede Mesleki Eğitim Programı (İMEP), üniversitemizin geliştirdiği ve lisans programlarına uyguladığı işyeri eğitim modelidir. Bu süreçte öğrenciler, eğitim dönemlerinin bir dönemini tam zamanlı birebir çalışma ile sektörde (anlaşmalı firmalarda) geçirmektedirler."
+
+  utter_imep_sartlari_info:
+    - text: "7.yarıyılın başı itibariyle AGNO=2.00 veya daha yüksek olmalıdır. 1., 3. ve 5. dönemlerden toplamda en fazla 3 ders alttan alınıyor olmalıdır. Güz dönemindeki derslerde devam zorunluluğu olmamalıdır. Güz Dönemindeki Laboratuvar derslerinden (Makine Lab. 1 gibi) başarılı olunmuş olmalıdır."
+
+  utter_imep_devam_zorunlulugu_info:
+    - text: "Hayır. Önce yıl bazlı alınması gereken dersler alınır. 1., 2. ve 3.sınıf güz dönemlerindeki derslerde devam zorunluluğu bulunuyorsa önce o dersler alınır. İMEP ise 4.sınıf güz döneminde seçilebilecek bir ders kapsamında görülmelidir."
+
+  utter_imep_yaz_okulu_info:
+    - text: "Devam zorunluluğu olan dersler için gerekli yaz okulu şartları sağlandığı takdirde, İMEP öncesinde yaz okulunda o ders/dersler alınarak devam şartı kaldırılabilir."
+
+  utter_mezuniyet_sartlari_info:
+    - text: "Toplam AKTS 240 veya üzerinde olmalıdır. Genel not ortalaması (AGNO) en az 2.00 olmalıdır. Müfredatta alınması gereken dersleri başarıyla geçmiş olmalıdır. Zorunlu yaz stajlarından geçer not alınmalıdır. Bölümümüz müfredatı %30 İngilizce olduğu için alınmış olan İngilizce derslerin AKTS toplamı en az 240*0.3=72 olmalıdır."
+
+  utter_erasmus_yararlanma_info:
+    - text: "Bir yükseköğretim kurumunda tam zamanlı olarak eğitim gören lisans, yüksek lisans ve doktora öğrencileri Erasmus öğrenim hareketliliğinden yararlanabilir."
+
+  utter_ek_tek_sinav_gecme_notu_info:
+    - text: "BURSA TEKNİK ÜNİVERSİTESİ LİSANS PROGRAMLARI İÇİN TEK DERS SINAVI USUL VE ESASLARI Madde 5, 2. bendinde belirtilmiştir."
+
+  utter_tek_sinav_nedir_info:
+    - text: "BURSA TEKNİK ÜNİVERSİTESİ LİSANS PROGRAMLARI İÇİN TEK DERS SINAVI USUL VE ESASLARI usul ve esaslarında belirtilmiştir."
+
+  utter_azami_sure_ek_sinav_info:
+    - text: "Öğrenci işleri sayfasında sol menüdeki 'Bilgilendirme/Azami Öğrenim Süresi/Ek Sınav' başlığı altında ilgili bilgiler mevcuttur."
+
+  utter_akademik_danisman_kimdir_info:
+    - text: "Üniversitemize kayıtlı öğrenciye birinci sınıftan itibaren her dönem ilgili bölüm başkanlığı tarafından danışman tayin edilir. Danışman, öğrencinin seçmiş olduğu dersleri inceleyen, programı ile uygunluğunu kontrol eden, ders ekleme, ders bırakma işlemlerini onaylayan, akademik konular ile ilgili rehberlik yapan öğretim elemanıdır. Öğrenciler akademik danışman bilgilerine kendi öğrenci işleri bilgi sisteminden ulaşabilirler."
+
+  utter_btu_konusmalari_dersi_info:
+    - text: "BTÜ Konuşmaları 1 ve BTÜ Konuşmaları 2 kodlu 3 AKTS’lik sosyal seçmeli ders olup aynı zamanda bu dersi alan öğrencilere Sosyal Transkript verilmektedir."
+
+  utter_butunleme_sinavi_nedir_info:
+    - text: "Öğrenciler, her yarıyılın sonunda, o yarıyıla ait başarısız, yetersiz veya şartlı oldukları derslerden bütünleme sınavına girebilirler. Ayrıca başarılı öğrenciler de isterlerse not yükseltmek için bütünleme sınavına girebilirler. Bütünleme sınavına girebilmek için sınavların yapılacağı eğitim-öğretim yılında ilgili derslere kayıt yaptırmış olmak ve bu derslerin yarıyıl sonu sınavına girebilme şartlarını yerine getirmiş olmak gereklidir. Bütünleme sınavlarına giremeyen öğrencilere mazeret sınav hakkı verilmez. Bütünleme sınavı notu, o dersin yarıyıl sonu sınavı notu yerine geçer."
+
+  utter_cift_anadal_programi_nedir_info:
+    - text: "Başarı şartını ve diğer koşulları sağlayan öğrencilerin, Üniversitemizdeki iki diploma programından eş zamanlı olarak ders alıp, iki ayrı diploma alabilmesini sağlayan programdır."
+
+  utter_ders_ekle_sil_donemi_info:
+    - text: "Akademik takvimde belirtilen ders kayıt haftasından sonraki haftadır. Öğrencilerimiz, kayıt yenileme süresini takip eden ve akademik takvimde belirtilen ders ekle/sil tarihlerinde danışmanın onayı ile yeni ders seçebilir veya seçtiği dersi bırakabilir."
+
+  utter_ders_intibak_basvurusu_info:
+    - text: "Öğrenci ders intibak ve eşdeğerlik başvurusunu, kaydı yapıldığı tarihten itibaren 10 (on) iş günü içinde; dilekçe, not döküm belgesi ve ders içerikleri ile birlikte ilgili bölüm başkanlığına yapar. Öğrenim süresi içerisinde sonradan kazanılan yetkinlikler veya başarılan dersler için, dersin başarıldığı eğitim-öğretim döneminden sonraki ilk dönemin kayıt yenileme/ders kayıtları bitiş tarihine kadar muafiyet dilekçesi verilebilir."
+
+  utter_ders_kayit_cakismasi_info:
+    - text: "Çakışan derse kaydolunamaz. Ancak öğrenciler çakışan dersi, eşdeğer olduğu program tarafından kabul edilmiş bir ders olmak şartı ile öncelikle kayıtlı bulunduğu fakültelerin diğer programlarından, ilgili bölüm başkanlığının önerisi ve ilgili yönetim kurulu kararı ile alabilir. Bunun için öğrenciler Bölüm Başkanlığına dilekçe vermelidir."
+
+  utter_ders_kontenjan_dolmasi_info:
+    - text: "Haftalık ders programları ve derslerin kontenjanları bölümler tarafından belirlenmektedir. Zorunlu kalınan durumlarda bölüm başkanlıkları ile iletişime geçilebilir."
+
+  utter_ders_secimi_kayit_yenileme_info:
+    - text: "Hazırlık sınıfı öğrencileri hariç tüm öğrencilerimiz her akademik yarıyılın başında akademik takvimde belirtilen süreler içerisinde öğrenci işleri bilgi sisteminden kayıt yenilemek zorundadır. Süresi içinde usulüne uygun olarak derslere kayıt yaptırmayan öğrenciler derslere devam edemez ve bu derslerin sınavına giremez."
+
+  utter_ders_devam_mecburiyeti_info:
+    - text: "Öğrenciler, derslerin teorik kısmına en az %70’ine, uygulama, laboratuvar, atölye ve stüdyo çalışmalarının ise %80’ine katılmak zorundadır. Öğrencilerin devam durumları dersin öğretim elemanı tarafından değerlendirilir. Bir dersin devam şartını bir kez yerine getiren öğrencilerin bu dersi tekrar almaları durumunda ilgili bölümün teklifi ve ilgili yönetim kurulu kararı ile derse devam etme koşulu aranmayabilir."
+
+  utter_e_kampus_giris_info:
+    - text: "ekampus.btu.edu.tr adresinden kullanıcı adı öğrenci numarası ve şifre olarak Btu*ogrencino ile giriş yapılabilir."
+
+  utter_e_posta_sifre_ogrenme_info:
+    - text: "Üniversitemize kayıt işleminiz tamamlandıktan sonra, telefon numaranıza e-posta adresi ve şifreniz SMS ile gönderilmektedir."
+
+  utter_e_posta_sifre_unuttum_info:
+    - text: "şifremi unuttum sayfasından güncelleme yapabilirsiniz."
+
+  utter_tekrar_alinmasi_gereken_dersler_info:
+    - text: "Öğrenciler (FF), (FD), (K), (D) notu aldıkları başarısız zorunlu dersleri, ilk açıldığı yarıyılda almak zorundadır."
+
+  utter_indirimli_seyahat_karti_info:
+    - text: "İndirimli seyahat kartı başvurunuz için gerekli belgeler ve yapılması gerekli işlemlere https://www.burulas.com.tr/ internet adresinden ulaşabilirsiniz. Tarafınızdan öğrenci belgesi talep edilmesi durumunda öğrenci belgenizi E-Devlet (www.turkiye.gov.tr) sisteminden alabilirsiniz."
+
+  utter_kayit_dondurma_info:
+    - text: "Öğrencilere belgeleyecekleri, haklı ve geçerli nedenlerin uzun süreli olması veya öğrenim ve eğitimlerine katkıda bulunacak Üniversite dışı burs, staj ve araştırma imkânları doğması halinde; ilgili yönetim kurulu kararı ile izinli geçirilen süre, azami süreye sayılmadan bir veya iki yarıyıl izin verilebilir. Toplamda izinli geçirilen süre iki yarıyılı aşamaz. Öğrencinin izinden yararlanabilmesi için durumunu belirten dilekçesi ve belgeleri ile birlikte ilgili bölüm başkanlığına en geç ilgili yarıyılın ders ekleme bırakma süresi bitimine kadar yazılı başvurması gereklidir. Ancak izin gerekçesinin ders ekleme bırakma süresi bitiminden sonra ortaya çıkması durumunda başvuru için süre kısıtlaması yoktur."
+
+  utter_katki_payi_ogrenim_ucreti_info:
+    - text: "Hazırlık sınıfı eğitimi hariç olmak üzere, dört yıllık lisans programlarından bu süre sonunda mezun olamayan öğrencilerden, ilgili dönem için öngörülen katkı payı ve öğrenim ücreti alınır. Çift ana dal programında kayıtlı olan öğrencilerden ise diploma programının öğrenim süresi ve ilave bir yıl sonunda bu madde hükümlerine göre katkı payı alınır."
+
+  utter_kayit_sildirme_info:
+    - text: "Kaydını sildirmek isteyen öğrencilerin, ıslak imzalı bir dilekçe ile Öğrenci İşleri Daire Başkanlığına şahsen başvurması ve ilişik kesme belgesini ilgili birimlere imzalatarak işlemlerini tamamlaması gerekir. Bu durumdaki öğrencilerin tüm öğrencilik hakkı sona erer."
+
+  utter_mazeret_sinavi_nedir_info:
+    - text: "Ara sınavlara mazeretleri nedeniyle giremeyen öğrenciler, ilgili Bölüm Başkanlığına mazeretlerini belirten bir dilekçeyle başvurmalıdır. Bölüm Başkanlığı ve Yönetim Kurulu Kararı ile mazereti kabul edilen öğrencilere mazeret sınavı yapılır. Mazeret sınavına giremeyen öğrenciye aynı ders için yeni bir mazeret sınavı hakkı verilmez."
+
+  utter_mazeret_ders_secimi_info:
+    - text: "Mazeretleri sebebiyle belirlenen tarihlerde kaydını yenileyemeyen öğrenci, mazereti ilgili yönetim kurulunca kabul edilmek kaydıyla, ders ekle/sil bitiminden sonraki on iş günü içerisinde ders seçimi yaparak kaydını yenileyebilir. Bu süre içinde de kaydını yenilemeyen öğrenci o yarıyıl kaydını yenilememiş sayılır. Bu şekilde kaybedilen süre eğitim-öğretim süresinden sayılır."
+
+  utter_ogrenci_belgesi_pasif_info:
+    - text: "Öğrencilerin ders kaydı yaptıkları dönemlerde durumları Aktif olmaktadır."
+
+  utter_ogrenci_belgesi_nasil_alinir_info:
+    - text: "Üniversitemizde öğrenci belgesi e-imzalı olarak verilmektedir (video anlatım). Öğrenci işleri bilgi sistemine obs.btu.edu.tr internet sayfasından giriş yaptıktan sonra, kullanıcı işlemleri, belge talepleri ekranında başvuru yaparak e-imzalı öğrenci belgenizi alabilirsiniz."
+
+  utter_obs_sifre_unuttum_info:
+    - text: "Öğrencilerin öğrenci bilgi sisteminde ki şifrelerini unutmaları durumunda obs.btu.edu.tr internet sayfasında bulunan Şifre Sıfırla butonu ile şifrelerini güncelleyebilirler. Bu işlemi yaparken sorun yaşayan öğrenciler oidb@btu.edu.tr mail adresine isim, soyisim ve öğrenci numaralarını içeren bir şifre yenileme talebinde bulunabilirler. Mail yolu ile şifre talebinde bulunan öğrencilerin yenilenen şifreleri, öğrenci bilgi sisteminde daha önce tanımlamış oldukları mail adreslerine gönderilecektir."
+
+  utter_obs_giris_info:
+    - text: "Öğrenciler öğrenci işleri bilgi sistemine obs.btu.edu.tr internet sayfasından giriş yapabilirler. İlk girişte sayfada bulunan Şifre Sıfırla linkinden sıfırlama işlemi yapmaları gerekmektedir."
+
+  utter_ogrenci_karti_nasil_alinir_info:
+    - text: "Öğrencilere ilk kayıtlarında ücretsiz olarak öğrenci kimlik kartı verilir. Öğrenci Kimlik Kartı Bölüm Sekreterliklerinden teslim alınabilir."
+
+  utter_ogrenci_karti_yenileme_info:
+    - text: "Üniversitemizin vermiş olduğu öğrenci kimlik kartının kullanıcı hatasından kaynaklı (kırılma, çizilme, silinme, kayıp etme, vb.) nedenlerle mükerrer öğrenci kimlik kartı taleplerinde; Ziraat Bankası Bursa Şb. TR190001000060562105605002 numaralı hesabına Kimlik Kartı ücretinin ödenmesi gerekmektedir."
+
+  utter_ogrenci_numarasi_ogrenme_info:
+    - text: "Üniversitemize yeni kayıt olan öğrenciler, öğrenci numarasını şifre yenileme sayfasından gerekli bilgileri doldurarak öğrenebilirler."
+
+  utter_ogretim_plani_nedir_info:
+    - text: "Öğretim planı; teorik dersler, uygulamalar, laboratuvarlar, atölye çalışmaları, bitirme çalışması, proje, staj, iş yeri uygulamaları ve benzeri çalışmaları kapsayan lisans düzeyleri için 30’ar AKTS kredilik yarıyıllar halinde toplam 240 AKTS kredisi olacak şekilde düzenlenir. Öğrenciler mezun olabilmek için müfredatındaki derslerin tamamını almak ve başarmak zorundadır."
+
+  utter_onceki_ogrenmelerin_taninmasi_basvuru_info:
+    - text: "Her yıl Akademik Takvim ile ilan edilen zaman aralığında ve öğretim yılı başlamadan önce yılda bir kez yapılır. Başvurular akademik birimlere yapılmaktadır."
+
+  utter_onceki_ogrenmelerin_taninmasi_nedir_info:
+    - text: "Öğrencilerin bir yükseköğretim kurumu dışında edindikleri kazanımların tanınması, kredilendirilmesi ve intibakının yapılmasıdır."
+
+  utter_osym_ilk_kayit_info:
+    - text: "Üniversiteye bağlı fakültelere girmeye hak kazanan adayın, www.btu.edu.tr internet adresinde ilan edilen tarihler arasında, Üniversiteye gelerek yüz yüze veya E-Devlet (www.turkiye.gov.tr) sisteminden kayıt yaptırmaları gerekmektedir. İlk kayıt yaptıracak öğrencilerin Üniversitemiz internet sayfasında yayınlanan kayıt kılavuzunda belirtilen belgeleri getirmeleri ve öğrenci işleri bilgi sistemi üzerinden öğrenci bilgi formunu doldurmaları gerekmektedir."
+
+  utter_program_ogrenim_sureleri_info:
+    - text: "Öğrenciler bir yıl süreli yabancı dil hazırlık sınıfı hariç, kayıt oldukları programa ilişkin derslerin verildiği dönemden başlamak üzere, her dönem için kayıt yaptırıp yaptırmadığına bakılmaksızın öğrenim süresi dört yıl olan lisans programlarını azami yedi yıl içinde tamamlamak zorundadırlar. Hazırlık eğitim süresi azami iki yıldır."
+
+  utter_secmeli_ders_nedir_info:
+    - text: "Seçmeli dersler, ilgili programın öğretim planında yer alan belirli ders grupları içinden seçerek alınabilecek derslerdir. Seçmeli derslerin okutulacağı yarıyıllar ile bu yarıyıllarda en az alınması gereken seçmeli ders sayısı veya kredisi, ilgili fakülte kurulunca öğretim planında belirtilir. Öğrenciler, daha önce alıp başarısız oldukları seçmeli bir dersin yerine saydırmak kaydı ile daha önce almadıkları farklı bir seçmeli dersi alabilir."
+
+  utter_sinav_sonucu_itiraz_info:
+    - text: "Sınav sonuçlarına itirazlar, sonuçların öğrenci bilgi sisteminde ilan edildiği tarihten itibaren beş iş günü içinde ilgili Bölüm Başkanlığına yazılı olarak yapılır. İtirazlar, ilgili yönetim kurulu tarafından karara bağlanır. İlgili karar öğrenciye yazılı olarak bildirilir ve değişiklik varsa öğrenci bilgi sistemine işlenir."
+
+  utter_sinav_turleri_info:
+    - text: "Sınavlar; ara sınav, yarıyıl sonu sınavı, mazeret sınavı, bütünleme sınavı, tek ders sınavı, muafiyet sınavı, ek sınav ve diğer sınavlar olarak yapılır."
+
+  utter_sinavlar_nasil_degerlendirilir_info:
+    - text: "Sınavlar Üniversitemiz “Ölçme ve Değerlendirme Yönergesine” göre değerlendirilmektedir."
+
+  utter_sosyal_transkript_basvuru_info:
+    - text: "Yapılan bir sosyal faaliyetin transkriptte görünebilmesi için öğrencinin Üniversitemiz ana web sayfasından yer alan Öğrenci Menüsü altında yer alan Sosyal Transkript Sistemi üzerinden başvurması gerekir."
+
+  utter_sosyal_transkript_nedir_info:
+    - text: "Öğrencilerin öğrenim süreleri boyunca üniversite birimleri, öğrenci toplulukları, üniversite ile işbirliği protokolü olan kamu kurum ve kuruluş ile sivil toplum kuruluşları tarafından organize edilen bilimsel, sosyal, kültürel, topluma dönük tüm faaliyetlere katılımlarını, sosyal sorumluluk projelerine dâhil olmaları sonucu elde edilen kazanımların tanınmasını ve sistemli olarak kayıt altına alınmasıyla ilgili süreçler ile oluşturulacak transkripttir."
+
+  utter_tek_ders_sinavi_nedir_info:
+    - text: "Mezun olmak üzere tek dersi (yaz stajları hariç) kalmış, bu dersinde devam şartını yerine getirmiş, varsa katkı payını/öğrenim ücretini yatırmış ve AGNO’ su en az 2,00 olan (Mühendislik Lisans Tamamlama programına kayıtlı öğrencileri için 2,00 AGNO şartı aranmaz) öğrencilere başarısız oldukları ders için tek ders sınav hakkı verilir."
+
+  utter_transkript_belgesi_nasil_alinir_info:
+    - text: "Üniversitemizde transkript belgesi e-imzalı olarak verilmektedir (video anlatım). Öğrenci işleri bilgi sistemine obs.btu.edu.tr internet sayfasından giriş yaptıktan sonra, kullanıcı işlemleri, belge talepleri ekranında başvuru yaparak e-imzalı transkript belgenizi alabilirsiniz."
+
+  utter_ilk_kayit_sonrasi_islem_info:
+    - text: "Üniversitemize kayıt yaptıran öğrencilerin akademik takvimde belirtilen süre içerisinde, elektronik ortamda ders seçimini yaparak ders seçimlerini danışmanlarına onaylatmaları gerekir."
+
+  utter_yan_dal_programi_nedir_info:
+    - text: "Başarı şartını ve diğer koşulları sağlayan öğrencilerin, başka bir diploma programı kapsamında sertifikaya yönelik belirli sayıda ders almalarını sağlayan programdır. (Yan dal yapılan program sonunda verilen sertifika diploma yerine geçmez.)"
+
+  utter_yatay_gecis_kosullari_info:
+    - text: "Kurumlar arası ve kurum içi yatay geçişlerle ilgili hususlar Resmî Gazete de yayımlanan Yükseköğretim Kurumlarında Önlisans ve Lisans Düzeyindeki Programlar Arasında Geçiş, Çift Anadal, Yandal ile Kurumlar Arası Kredi Transferi Yapılması Esaslarına İlişkin Yönetmelik ile Senato tarafından belirlenen usul ve esaslara göre belirlenir."
+
+  utter_yurt_ici_disi_degisim_info:
+    - text: "Üniversite ile yurt dışındaki üniversiteler arasında yapılan ikili anlaşmalar ve Farabi, Erasmus, Mevlana gibi öğrenci değişim programları çerçevesinde, bu üniversitelere bir veya iki yarıyıl süreyle öğrenci gönderilebilir. Anlaşmalı yurt içi veya yurt dışı üniversiteler ile işbirliği ve değişim programları hakkında intoffice.btu.edu.tr internet adresinden bilgi edinebilirsiniz."
